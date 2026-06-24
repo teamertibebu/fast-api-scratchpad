@@ -99,7 +99,7 @@ async def test_query_params(greeting: str, favorite: str | None = None, age: int
 
 def print_hi(first_name:str, last_name:str):
     # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {first_name + ' ' + last_name}')  # Press F9 to toggle the breakpoint.
+    print(f"Hi, {first_name} {last_name}")  # Press F9 to toggle the breakpoint.
 
 
 # Press the green button in the gutter to run the script.
